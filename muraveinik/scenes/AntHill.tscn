@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c6261uptjn62w"]
+
+[ext_resource type="Script" uid="uid://hrxj6r5vpou1" path="res://scripts/AntHill.gd" id="1_2ijdb"]
+
+[node name="AntHill" type="Node2D" unique_id=980675586]
+script = ExtResource("1_2ijdb")
